@@ -1,0 +1,7 @@
+groq
+python-dotenv
+rank-bm25
+sentence-transformers
+numpy
+truststore  # makes Python trust the Windows certificate store (needed behind Avast HTTPS scanning)
+certifi     # used by get_docs.py

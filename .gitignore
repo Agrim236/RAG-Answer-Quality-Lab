@@ -1,0 +1,14 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# local environment
+.venv/
+__pycache__/
+
+# generated caches and evaluation progress
+.cache/
+cache.json
+cache.json.tmp
+eval_checkpoint.jsonl

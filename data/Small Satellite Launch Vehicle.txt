@@ -1,0 +1,74 @@
+The Small Satellite Launch Vehicle (SSLV) is a small-lift launch vehicle developed by ISRO to deliver 500 kg (1,100 lb) payload to low Earth orbit (500 km (310 mi)) or 300 kg (660 lb) payload to Sun-synchronous orbit (500 km (310 mi)). The rocket supports multi-orbital drop-offs capability for small satellites.
+The maiden flight SSLV-D1 was conducted from First Launch Pad on 7 August 2022, however, the payload failed to reach the intended orbit. The second flight SSLV-D2 was successful in delivering payload into orbit on 10 February 2023.
+SSLV is made keeping low cost, low turnaround time in mind with launch-on-demand flexibility under minimal infrastructure requirements. It is capable of carrying multiple satellites. Once SSLV is operational, NewSpace India Limited (NSIL) and a group of Indian companies will manage the mass production and launch activities.
+
+
+== History ==
+
+
+=== Development ===
+In 2015, a National Institute of Advanced Studies report by Rajaram Nagappa proposed development path of a 'Small Satellite launch Vehicle-1' to launch strategic payloads. In National Space Science Symposium 2016, then Director of Liquid Propulsion Systems Centre, S. Somanath also acknowledged a need for identifying a cost effective launch vehicle configuration with 500 kg payload capacity to LEO and by November 2017, development of such launch vehicle was underway.
+By December 2018, the Vikram Sarabhai Space Centre (VSSC) completed the design for the vehicle. The aerodynamic characterization research was conducted at the National Aerospace Laboratories' 1.2m Trisonic Wind Tunnel Facility.
+In December 2020, all booster segments for SSLV first stage (SS1) static test (ST01) were received and assembly was done in Second Vehicle Assembly Building (SVAB).
+The first static fire test (ST01) of the SS1 first-stage booster conducted on 18 March 2021 was unsuccessful. About 60 seconds into the test, oscillations were observed and after 95 seconds, the nozzle of SS1 stage disintegrated. The nominal duration of test was 110 seconds. To qualify for flight, SSLV's solid first stage SS1 has to perform two consecutive nominal static fire tests.The SSLV Payload Fairing (SPLF) functional qualification test was completed in August 2021. The second static fire test of SSLV first stage SS1 was conducted on 14 March 2022 at SDSC-SHAR and met the required test objectives.
+
+
+=== Further Development ===
+Following the launch of SSLV-D3, the launcher was declared operational. The development team will continue to search for specific operational activities in the VTM stage before ISRO supplies the industry with SSLV technology for serial production. Any necessary fine-tuning will be finished prior to the technology transfer.Repeatable flight performance of the SSLV vehicle systems has also been demonstrated by SSLV-D3. The final developmental flight will allow the selected commercial partner and NewSpace India Limited to use the rocket for operational flights.
+ISRO carried out a successful static test of an improved version of the third stage of the SSLV on 30 December 2025, at the Solid Motor Static Test Facility of SDSC. It validated an improved version of the SS3 stage with a Carbon-epoxy Motor case built by VSSC, which has significantly reduced the mass of the stage, thereby improving the payload performance of SSLV by 90 kg. The stage also features an improved design for the igniter and nozzle system. It will be deployed on the next flight mission of the SSLV onwards.
+ISRO carried out a similar static test for improvements in the vehicles first stage on 11 August 2026 at the Solid Motor Static Test Facility of SDSC.The design improvements that were tested include more optimized thermal protection system and process improvements in the nozzle sub-system to make it more production friendly along with a reduction in the mass. This led to an enhanced propellant burn rate in two motor segments, boosting payload capacity further by another 100kg.
+
+
+=== Commercialisation ===
+The SSLV program has been planned from the beginning a rocket  to be privatised by ISRO. As of February 2025, a bidding process is underway. Six companies, Including Prominent Indian companies such as  Adani Defence ; Bharat Dynamics Limited; and Hindustan Aeronautics Limited had expressed interest in bidding for the vehicle's technology, while at least ten companies and consortia have expressed interest in manufacturing. 
+In June 2025, Hindustan Aeronautics Limited  was awarded the full contract to manufacture, market, and launch the SSLV rocket, following a TOT agreement with ISRO. HAL was selected from a list of nine bidders and were the highest techno-commercial bid, valued at ₹5.1 billion ($59 million) .The TOT-agreement  is expected to take two years to finalise. ISRO is planning to Award a contract to HAL in partnership with L&T for the supply of an initial batch of Five SSLV rockets for ISRO launches. On 10 September 2025, ISRO and HAL signed an agreement of technology transfer agreement to produce two SSLV rockets in 2 years.
+
+
+== Vehicle description ==
+
+The SSLV was developed with the aim of launching small satellites commercially at drastically reduced price and higher launch rate compared to Polar Satellite Launch Vehicle (PSLV). The development cost of SSLV is ₹169.07 crore (equivalent to ₹207 crore or US$22 million in 2026) and the manufacturing cost is expected to be ₹30 crore (US$3.2 million) to ₹35 crore (US$3.7 million). According to analysts, this places it among the most affordable rockets in its class.
+The projected high launch rate relies on largely autonomous launch operation and on overall simple logistics. To compare, a PSLV launch involves 600 officials while SSLV launch operations would be managed by a small team of about six people. The launch readiness period of the SSLV is expected to be less than a week instead of months. The launch vehicle can be assembled both vertically like the existing PSLV and Geosynchronous Satellite Launch Vehicle (GSLV) and horizontally like the retired Satellite Launch Vehicle (SLV) and Augmented Satellite Launch Vehicle (ASLV).
+The first three stages of the vehicle use HTPB based solid propellant, with a fourth terminal stage being a Velocity-Trimming Module (VTM) with  eight 50 N thrusters for reaction control and eight 50 N axial thrusters for changing velocity. With these VTM can add Delta-v of up to 172 m/s.
+The first stage (SS1) and third stage (SS3) of SSLV are newly developed while second stage (SS2) is derived from third stage (HPS3) of PSLV.
+
+
+=== SSLV Launch Complex ===
+
+The early developmental flights and those to inclined orbits will launch from Sriharikota, at first using the First Launch pad at SDSC and later from dedicated facility called the SSLV Launch Complex (SLC) in Kulasekharapatnam. Tenders related to manufacturing, installation, assembly, inspection, testing and Self Propelled launching Unit (SPU) were released in October 2019.
+This new spaceport, under development, near Kulasekharapatnam in Tamil Nadu will handle SSLV launches to Sun-synchronous orbit when complete.
+
+
+=== General Characteristics ===
+Vehicle characteristics:
+
+Height: 34 meters
+Diameter: 2 meters
+Mass: 120 tonnes
+Payloads capabilities
+
+Single/Multi Satellites - Nano, Micro, Mini satellites
+500 kg in 500 km orbit at 35° to 55° inclination range.
+Up to 300 kg into 500 km sun-synchronous orbit.
+
+
+== SSLV launch statistics ==
+
+Decade-wise summary of SSLV launches
+
+
+== See also ==
+ 
+ISRO
+List of SSLV launches
+Polar Satellite Launch Vehicle
+Geosynchronous Satellite Launch Vehicle
+LVM3
+Next Generation Launch Vehicle
+Launch vehicles of ISRO
+
+
+== References ==
+
+
+== External links ==
+ Media related to Small Satellite Launch Vehicle at Wikimedia Commons
